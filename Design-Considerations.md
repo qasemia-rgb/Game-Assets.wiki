@@ -1,8 +1,8 @@
 # Overview
 A low-poly mimic chest designed for a game environment. It appears as a normal treasure chest but reveals animated features (eyes, tongue, teeth) to surprise the user.
 # End Users
-Gamers
-Game developers
+Teen players aged 13-18 who enjoys fantasy horror style as well as players who likes the feature of the chest and the environments. Its likely used in PC where performance and stylized graphics matter more than realsim.
+
 # Requirements
 - Key hole
   - center of chest
